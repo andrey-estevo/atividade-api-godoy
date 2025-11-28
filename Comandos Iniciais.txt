@@ -1,0 +1,11 @@
+npm init -y
+
+npm install express
+
+npm install / npm i
+
+npm start
+
+npm install --save-dev nodemon
+
+npm run dev
